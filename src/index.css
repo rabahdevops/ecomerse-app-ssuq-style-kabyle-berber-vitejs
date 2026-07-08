@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAFAF8;
+  color: #16160F;
+}
+
+::selection {
+  background-color: #2E4034;
+  color: #FAFAF8;
+}
+.ListHome li{
+  transition: all 0.3s ease-in-out;
+  border-bottom: 1px solid transparent;
+
+}
+.ListHome li:hover{
+  border-bottom: 1px solid #000;
+}
+
+/* Focus visible clair et sobre, accessibilité conservée */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #2E4034;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
